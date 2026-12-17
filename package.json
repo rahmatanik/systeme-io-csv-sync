@@ -1,0 +1,44 @@
+{
+  "name": "systeme-io-csv-sync",
+  "version": "1.0.0",
+  "description": "CLI to import CSV contacts into Systeme.io with field mapping, auto-created tags, dry-run and rate-limit handling.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --experimental-strip-types --no-warnings --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  },
+  "keywords": [
+    "systeme.io",
+    "systeme",
+    "csv",
+    "import",
+    "email-marketing"
+  ],
+  "author": "Rahmat Ullah",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahmatanik/systeme-io-csv-sync.git"
+  },
+  "bin": {
+    "systeme-io-csv-sync": "./dist/cli.js"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "emailColumn": "Email",
+  "fieldMap": { "First Name": "first_name", "Last Name": "surname", "Phone": "phone_number", "City": "city" },
+  "tags": ["imported-2026"],
+  "tagColumn": "Interests"
+}
